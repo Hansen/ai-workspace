@@ -1,8 +1,8 @@
-# AI Workspace 1.0.0 · File-based handoffs / 用文件接续项目
+# AI Workspace 1.1.0 · Switch assistants / 跨助手交接
 
-Start with a project folder, three Markdown records and one read-only handoff. The optional Drive index points to projects instead of copying their status.
+Project IDs and shared revisions help spot mixed records. Start from the project directory or supply three reviewed snapshots. Do not assume your client loads project rules.
 
-从一个项目目录、三份 Markdown 记录和一次只读交接开始。可选的云盘总索引只登记入口，不复制项目进度。
+新增项目代号和统一批次，便于发现混版。打开具体项目或提供三份经过审核的快照，不依赖工具自动加载规则。
 
 Historical edition, imported from the original Chinese distribution. The Git tag records the import, not the original development date.
 
@@ -14,8 +14,8 @@ Extract into a **new private folder**. Never overwrite a working project or comm
 
 ## Download / 下载
 
-- [ai-workspace-standard-1.0.0-zh.zip](downloads/v1.0.0/ai-workspace-standard-1.0.0-zh.zip)
-- [field-guide-1.0.0-zh.pdf](downloads/v1.0.0/field-guide-1.0.0-zh.pdf)
-- [SHA256SUMS](downloads/v1.0.0/SHA256SUMS)
+- [ai-workspace-standard-1.1.0-zh.zip](downloads/v1.1.0/ai-workspace-standard-1.1.0-zh.zip)
+- [field-guide-1.1.0-zh.pdf](downloads/v1.1.0/field-guide-1.1.0-zh.pdf)
+- [SHA256SUMS](downloads/v1.1.0/SHA256SUMS)
 
 [Editable templates / 可编辑模板](templates/standard/) · [MIT](LICENSE)
