@@ -1,4 +1,8 @@
-# 我的 AI 工作区
+# Standard 1.2
+
+[体检、历史快照与隐私说明](00_AI_Context/04_AI协作规范/工作区1.2.md) · [工具台账](03_Tools/01_AI_Tools/AI_CAPABILITIES.md) · [复盘模板](03_Tools/03_Templates/项目复盘.md)
+
+## 我的 AI 工作区
 
 先看 [文件夹中文速查](00_AI_Context/04_AI协作规范/文件夹中文速查.md)。
 一个任务只选一个项目，先读它的进度。新项目从 `03_Tools/03_Templates/通用项目` 复制到 `01_Projects/01_Active` 后再填内容。

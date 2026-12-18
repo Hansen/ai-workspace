@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="312" viewBox="0 0 1200 312" role="img" aria-labelledby="title desc">
+  <title id="title">AI Workspace — file-based handoffs</title>
+  <desc id="desc">A small stack of context, status and decision records travels from one assistant to the next.</desc>
+  <defs>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1" fill="#a6dcc2" opacity=".23"/></pattern>
+  </defs>
+  <rect width="1200" height="312" rx="22" fill="#0b383a"/>
+  <path d="M565 0H1178Q1200 0 1200 22V290Q1200 312 1178 312H565Z" fill="url(#dots)"/>
+  <g font-family="monospace" fill="#afe5c7" font-size="16" letter-spacing="2">
+    <text x="50" y="58">AI WORKSPACE / 1.2</text>
+    <text x="50" y="261" fill="#fec387" letter-spacing="1">MARKDOWN   /   LOCAL FILES   /   YOUR CALL</text>
+  </g>
+  <g font-family="Georgia, serif" font-size="61" fill="#faf8e9">
+    <text x="47" y="137">Change assistants.</text>
+    <text x="47" y="202" font-style="italic" fill="#afe5c7">Keep the thread.</text>
+  </g>
+  <g transform="translate(670 34)" font-family="monospace" font-weight="bold" font-size="23" fill="#0b383a">
+    <g transform="rotate(-4 190 44)">
+      <rect width="385" height="97" rx="12" fill="#f7f6ec"/>
+      <path d="M26 24h21l7 7v22H26z M46 24v9h8 M33 41h13 M33 46h10" fill="none" stroke="#0b383a" stroke-width="2"/>
+      <text x="78" y="48">CONTEXT.md</text><text x="323" y="48" opacity=".6">01</text>
+    </g>
+    <g transform="translate(38 74)">
+      <rect width="385" height="97" rx="12" fill="#afe5c7"/>
+      <circle cx="39" cy="38" r="14" fill="none" stroke="#0b383a" stroke-width="2.5"/>
+      <path d="M39 28v11h9" fill="none" stroke="#0b383a" stroke-width="3"/>
+      <text x="78" y="47">STATUS.md</text><text x="323" y="47" opacity=".6">02</text>
+    </g>
+    <g transform="translate(78 150) rotate(3 190 44)">
+      <rect width="385" height="87" rx="12" fill="#fec387"/>
+      <path d="m26 43 9 9 18-20" fill="none" stroke="#0b383a" stroke-width="4"/>
+      <text x="78" y="51">DECISIONS.md</text><text x="323" y="51" opacity=".6">03</text>
+    </g>
+  </g>
+</svg>
