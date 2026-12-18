@@ -2,6 +2,10 @@
 
 [English](README.md) · **简体中文** · [使用与升级](docs/guide.md) · [版本记录](CHANGELOG.md) · [MIT](LICENSE)
 
+> **第一次用？先看[新手上手指南](docs/start-here.zh-CN.md)。** 从选文件夹到第一次提问、收工保存、下次接手，一步步照着做。
+>
+> 只用网页聊天也能开始，不需要命令行。[想安装或使用 Skill？直接看这里](docs/start-here.zh-CN.md#skill)。
+
 ![三份文件接续项目：背景、进度和决定](docs/cover.svg)
 
 **AI Workspace 是一套以本地文件为主的项目管理与 AI 交接系统。** 它把项目背景、进度和决定保存在可读的 Markdown 文件里。无论是写文章、做调研，还是开发软件，你都可以在不同助手之间切换，或隔几周回来继续做。原件由你保管，不需要绑定特定 AI、云盘或付费插件。

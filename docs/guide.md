@@ -2,6 +2,10 @@
 
 [English home](../README.md) · [中文首页](../README.zh-CN.md) · [Downloads / 下载](../CHANGELOG.md)
 
+New here? [Walk through your first session](start-here.md) before using the optional commands.
+
+第一次用？先看[新手指南：选目录、开会话、用技能、做交接](start-here.zh-CN.md)，不用先学命令。
+
 ## 1. Choose and verify · 选择与校验
 
 Lite is for one project. Standard adds a folder tree and an optional Python utility. Download a single kit and its version's `SHA256SUMS`. Compare the **entire** digest next to the exact filename. A checksum detects changed bytes; it does not verify who published the file.

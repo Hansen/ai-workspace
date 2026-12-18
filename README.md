@@ -2,6 +2,10 @@
 
 **English** · [简体中文](README.zh-CN.md) · [Field guide](docs/guide.md) · [Release history](CHANGELOG.md) · [MIT](LICENSE)
 
+> **First time here?** [Start with your first session](docs/start-here.md) · [中文新手指南](docs/start-here.zh-CN.md)
+>
+> Pick the right folder, try a copyable prompt, save your progress and reopen it in a fresh chat. No terminal or skills required.
+
 ![Three portable project records: context, status and decisions](docs/cover.svg)
 
 **AI Workspace is a local-first system for managing projects across AI assistants.** It keeps your brief, progress and decisions in plain Markdown. Whether you're drafting an article, researching a market or building software, you can switch tools or return weeks later and pick up where you left off. You own the files. No particular assistant, cloud account or paid plugin is required.
