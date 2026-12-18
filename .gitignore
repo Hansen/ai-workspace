@@ -1,0 +1,18 @@
+# Keep personal runs and recovery artifacts out of this distribution repository.
+.DS_Store
+Thumbs.db
+__pycache__/
+*.py[cod]
+.env
+.env.*
+.venv/
+.idea/
+.vscode/
+/AI_Workspace/
+/my-workspace/
+/dist/
+/build/
+*.zip
+!downloads/*/*.zip
+恢复核对_*/
+*.log
