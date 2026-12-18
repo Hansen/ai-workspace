@@ -4,7 +4,9 @@
 
 ![Three portable project records: context, status and decisions](docs/cover.svg)
 
-**Switch assistants without starting over.** Keep your project in plain Markdown, not in a particular chat app. Give the next assistant just enough information to continue.
+**AI Workspace is a local-first system for managing projects across AI assistants.** It keeps your brief, progress and decisions in plain Markdown. Whether you're drafting an article, researching a market or building software, you can switch tools or return weeks later and pick up where you left off. You own the files. No particular assistant, cloud account or paid plugin is required.
+
+[Features](#features) · [Choose a kit](#choose-a-kit) · [Try a handoff](#try-a-handoff) · [Terminal commands](#standard-in-a-terminal)
 
 ## Why this exists
 
@@ -17,6 +19,29 @@ This project started with a simpler question: **could someone who missed every m
 | [CONTEXT.md](templates/en/lite/01_My_Project/CONTEXT.md) | What are we trying to deliver? | A reading club invitation for new members. |
 | [STATUS.md](templates/en/lite/01_My_Project/STATUS.md) | What is true now? What's next? | Registration closes Friday. Draft the notice; do not send it. |
 | [DECISIONS.md](templates/en/lite/01_My_Project/DECISIONS.md) | What changed and why? | D002 moves the deadline from Thursday to Friday. D001's 12-seat limit stands. |
+
+## Features
+
+**Both Lite and Standard work with a text editor.** When switching assistants, share only the three reviewed records. Ask the new reader to quote the project ID, revision and a line from each file. That gives you a way to spot a missing record, a different project or a mix of revisions.
+
+**Standard adds six capabilities:**
+
+- **Manage multiple projects.** Start from a blank template or run `new`. Separate active, paused and completed projects. The [index](templates/en/standard/AI_Workspace/00_Shared/INDEX.md) points to projects; each project maintains its own status.
+- **Track tasks and hand off work.** Record priority, ownership and acceptance evidence in [TASKS.md](templates/en/standard/AI_Workspace/01_Projects/01_Active/01_My_Project/TASKS.md). Leave unfinished work, blockers and the next action in [HANDOFF.md](templates/en/standard/AI_Workspace/01_Projects/01_Active/01_My_Project/HANDOFF.md). Both stay local by default.
+- **Choose what to share.** Keep drafts and private discussions separate from approved summaries. Paste the records manually or follow the [sharing guide](templates/en/standard/AI_Workspace/00_AI_Context/04_Collaboration/SHARING.md) to connect Google Drive and a ChatGPT project.
+- **Check workspace health.** Read-only `check` flags missing files, broken local links, duplicate project IDs and mismatched revisions. It also warns about old status dates and unexpected items in shared folders.
+- **Keep recoverable snapshots.** `snapshot` saves selected working documents. While running in the foreground, `watch` checks every 15 minutes and saves changes. `restore` puts old copies in a separate review folder without overwriting current files.
+- **Reuse lessons.** Capture proven methods in a [retrospective](templates/en/standard/AI_Workspace/03_Tools/03_Templates/RETROSPECTIVE.md). Keep a [tool register](templates/en/standard/AI_Workspace/03_Tools/01_AI_Tools/AI_CAPABILITIES.md) of capabilities you actually tested and what they cost.
+
+### A handoff in practice
+
+Suppose you plan a feature in ChatGPT, implement it with Codex and return the next morning in Cursor.
+
+1. **After planning**, ask ChatGPT to separate agreed requirements from alternatives. Review the draft and record only confirmed decisions.
+2. **During development**, have Codex read the project files. Before signing off, back up the records and update the status: “Export works; empty tables are still untested.” Put the reproduction steps in the local handoff.
+3. **The next morning**, ask Cursor to cite the current status and handoff, then test an empty export before changing any code.
+
+The tools never need to connect to each other. You approve the conclusions, one writer saves them, and the next reader starts with evidence.
 
 ## Choose a kit
 
